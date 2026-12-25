@@ -3,9 +3,9 @@
 **A white tiger bust for Blender, with an editable groom, five lotus bells and a carved plinth.**  
 一尊可拆分编辑的白虎头颈雕塑。沿面颊梳开的毛发、缠绕的绳结、五枚莲纹铃铛与回纹底座均可单独查看。
 
-[**Download the full edition · 下载完整包**](https://github.com/a206870-debug/Baihu-White-Tiger/releases/download/v1.0.0/Baihu-White-Tiger-v1.0.0.zip)　 /　[**GLB · 网页版**](https://github.com/a206870-debug/Baihu-White-Tiger/releases/download/v1.0.0/Baihu-Web.glb)　 /　[**SHA-256**](https://github.com/a206870-debug/Baihu-White-Tiger/releases/download/v1.0.0/SHA256SUMS.txt)
+[**View in 3D · 360° 在线预览**](https://sketchfab.com/3d-models/baihu-guardian-of-the-mountains-9e2e174f56294310a466d8646027c4fd)　 /　[**Download the full edition · 下载完整包**](https://github.com/a206870-debug/Baihu-White-Tiger/releases/download/v1.0.0/Baihu-White-Tiger-v1.0.0.zip)　 /　[**GLB · 网页版**](https://github.com/a206870-debug/Baihu-White-Tiger/releases/download/v1.0.0/Baihu-Web.glb)　 /　[**SHA-256**](https://github.com/a206870-debug/Baihu-White-Tiger/releases/download/v1.0.0/SHA256SUMS.txt)
 
-![白虎·镇山｜Blender 精雕版，白虎头颈、莲纹铃铛与回纹底座](preview/Baihu.jpg)
+[![白虎·镇山｜Blender 精雕版，白虎头颈、莲纹铃铛与回纹底座](preview/Baihu.jpg)](https://sketchfab.com/3d-models/baihu-guardian-of-the-mountains-9e2e174f56294310a466d8646027c4fd)
 
 ## Pick a file  /  选择版本
 
